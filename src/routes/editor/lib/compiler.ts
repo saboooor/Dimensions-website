@@ -3,7 +3,7 @@ import type {
   ParticleColor,
   PositionConfig,
   AnimationConfig,
-} from "../particle/lib/types";
+} from "./types";
 
 declare const jsyaml: any;
 

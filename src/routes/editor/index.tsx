@@ -299,8 +299,8 @@ export default component$(() => {
     void generateYaml();
   });
 
-  const downloadYaml = $(() => {
-    generateYaml();
+  const downloadYaml = $(async () => {
+    await generateYaml();
     const id = store.portalID || 'testPortal';
     const blob = new Blob([store.configYaml], { type: 'text/yaml' });
     const url = URL.createObjectURL(blob);
@@ -312,7 +312,7 @@ export default component$(() => {
   });
 
   const copyYaml = $(async () => {
-    generateYaml();
+    await generateYaml();
     if (typeof navigator !== 'undefined' && navigator.clipboard) {
       await navigator.clipboard.writeText(store.configYaml);
       store.copiedConfig = true;
@@ -1057,7 +1057,6 @@ export default component$(() => {
                 {store.configYaml || (void generateYaml(), store.configYaml)}
               </pre>
             </div>
-          </aside>
           </aside>
 
           {/* CENTER PANEL: 3D Viewport */}
