@@ -12,7 +12,7 @@
         "@auth/drizzle-adapter": "^1.11.2",
         "@auth/qwik": "^0.9.2",
         "@luminescent/icons-qwik": "0.1.1",
-        "@luminescent/ui": "^7.2.0-1",
+        "@luminescent/ui": "^7.2.2",
         "@luminescent/ui-qwik": "7.0.0-23",
         "@qwik.dev/core": "2.0.0-rc.6",
         "@qwik.dev/router": "2.0.0-rc.6",
@@ -264,7 +264,7 @@
 
     "@luminescent/icons-qwik": ["@luminescent/icons-qwik@0.1.1", "", {}, "sha512-W69uzPt9qAhqShl74bma9yzRqXv8FNJLz3R/R6vC4Z5rXYaZJ4W2fcITOUX33WBmKIlq6YNPrm6rWWY6tfMikw=="],
 
-    "@luminescent/ui": ["@luminescent/ui@7.2.0-1", "", {}, "sha512-rxXYWh+pLTc3d5bkXFXAx26Jr7rI997Q30QgjHCz5HIPc3bee6NK9M/G2wqN5m9UCnO4iHXqE6HlwDf4On5FNA=="],
+    "@luminescent/ui": ["@luminescent/ui@7.2.2", "", {}, "sha512-QAtQgtz/Of38mBAWt6pr0hK030Y8fjxFCTyktQgA4lmbDawkMFVNUZ/AmI0d2KhNMXUYt2b3XnCkH8cfiTUjfg=="],
 
     "@luminescent/ui-qwik": ["@luminescent/ui-qwik@7.0.0-23", "", { "peerDependencies": { "@luminescent/ui": "7.1.0" } }, "sha512-HyQuAqYWWAPeD2jq2fdpvX1wH1KAzVJJAaqq/g7AhpdrZmimCNrPIdsX3txnh57keI4AhzJwZtbvdH9JgpHYCA=="],
 
