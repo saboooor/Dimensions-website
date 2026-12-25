@@ -124,7 +124,7 @@ export const useLinkPaypalAction = routeAction$(
           };
         }
 
-        const orderData = (await orderRes.json()) as any;
+        const orderData: { status: string } = await orderRes.json();
         if (
           orderData.status !== 'COMPLETED' &&
           orderData.status !== 'APPROVED'
@@ -135,7 +135,7 @@ export const useLinkPaypalAction = routeAction$(
           };
         }
       } else {
-        const saleData = (await saleRes.json()) as any;
+        const saleData: { state: string } = await saleRes.json();
         if (saleData.state !== 'completed') {
           return {
             success: false,

@@ -21,6 +21,10 @@ export interface PortalCardData {
   isLiked: boolean;
 }
 
+type PortalsResponse =
+  | { success: true; portals: PortalCardData[]; hasMore: boolean }
+  | { success: false; message: string };
+
 /**
  * Loader to fetch the first page of portals on server load.
  */
@@ -164,7 +168,7 @@ export default component$(() => {
       const res = await fetch(
         `/portals/api?page=${nextPage}&showAll=${state.showAll}`
       );
-      const data = (await res.json()) as any;
+      const data: PortalsResponse = await res.json();
 
       if (data.success) {
         state.portals = [...state.portals, ...data.portals];
@@ -186,7 +190,7 @@ export default component$(() => {
 
     try {
       const res = await fetch(`/portals/api?page=1&showAll=${state.showAll}`);
-      const data = (await res.json()) as any;
+      const data: PortalsResponse = await res.json();
 
       if (data.success) {
         state.portals = data.portals;

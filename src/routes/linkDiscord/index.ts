@@ -43,7 +43,7 @@ export const onGet: RequestHandler = async (requestEvent) => {
       throw new Error('Failed to exchange Discord code');
     }
 
-    const tokenData = (await tokenResponse.json()) as any;
+    const tokenData: { access_token: string } = await tokenResponse.json();
     const accessToken = tokenData.access_token;
 
     // 2. Fetch user profile
@@ -57,7 +57,11 @@ export const onGet: RequestHandler = async (requestEvent) => {
       throw new Error('Failed to fetch Discord user profile');
     }
 
-    const discordUser = (await userResponse.json()) as any;
+    const discordUser: {
+      username: string;
+      discriminator?: string;
+      id: string;
+    } = await userResponse.json();
     const discordTag = `${discordUser.username}#${discordUser.discriminator || '0'}`;
     const discordId = discordUser.id;
 
